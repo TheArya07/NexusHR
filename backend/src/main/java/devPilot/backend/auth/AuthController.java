@@ -16,6 +16,7 @@ public class AuthController {
         this.authService = authService;
     }
 
+
     @PostMapping("/register")
     @ResponseStatus(HttpStatus.CREATED)
     public AuthResponse register(@RequestBody RegisterRequest request) {
